@@ -1,0 +1,6 @@
+{
+  "name": "Gworld",
+  "description": "Unified AI genomics platform connecting NCBI, ClinVar, Ensembl, UniProt, Open Targets, and PubChem for one-step sequence matching, disease recognition, and drug discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

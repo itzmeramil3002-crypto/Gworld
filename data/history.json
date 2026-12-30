@@ -1,0 +1,3708 @@
+[
+  {
+    "id": "gw-1798647166989-4e082b",
+    "timestamp": "2026-12-30T16:12:46.989Z",
+    "sampleLabel": "HER2 query",
+    "dataset": {
+      "rawInput": "ERBB2",
+      "format": "identifier",
+      "header": "ERBB2",
+      "sequence": "",
+      "vcfRecords": [],
+      "identifier": "ERBB2",
+      "length": 0,
+      "gcContent": 0,
+      "atContent": 0,
+      "baseCounts": {},
+      "molecularWeightDa": 0,
+      "meltingTempC": null,
+      "complexityScore": 0,
+      "translatedProtein": "",
+      "cagRepeatCount": null
+    },
+    "alignment": null,
+    "topMatches": [],
+    "matchedReference": null,
+    "liveData": {
+      "ncbiGenes": [
+        {
+          "uid": "2064",
+          "name": "ERBB2",
+          "description": "erb-b2 receptor tyrosine kinase 2",
+          "chromosome": "17",
+          "summary": "This gene encodes a member of the epidermal growth factor (EGF) receptor family of receptor tyrosine kinases. This protein has no ligand binding domain of its own and therefore cannot bind growth factors. However, it does bind tightly to other ligand-bound EGF receptor family members to form a heterodimer, stabilizing ligand binding and enhancing kinase-mediated activation of downstream signalling pathways, such as t",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2064"
+        }
+      ],
+      "clinvarVariants": [
+        {
+          "uid": "4890661",
+          "title": "NM_004448.4(ERBB2):c.1018C>T (p.Arg340Ter)",
+          "clinicalSignificance": "Pathogenic",
+          "traits": [
+            "Visceral neuropathy, familial, 2, autosomal recessive"
+          ],
+          "gene": "ERBB2",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4890661/"
+        },
+        {
+          "uid": "4890660",
+          "title": "NM_004448.4(ERBB2):c.3412+1_3412+13del",
+          "clinicalSignificance": "Likely pathogenic",
+          "traits": [
+            "Visceral neuropathy, familial, 2, autosomal recessive"
+          ],
+          "gene": "ERBB2",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4890660/"
+        },
+        {
+          "uid": "4682915",
+          "title": "GRCh37/hg19 17q12-21.2(chr17:33220181-39572233)x3",
+          "clinicalSignificance": "Pathogenic",
+          "traits": [
+            "not provided"
+          ],
+          "gene": "AATF",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4682915/"
+        },
+        {
+          "uid": "4420957",
+          "title": "NM_004448.4(ERBB2):c.2264T>G (p.Leu755Trp)",
+          "clinicalSignificance": "",
+          "traits": [],
+          "gene": "ERBB2",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4420957/"
+        },
+        {
+          "uid": "4420941",
+          "title": "NM_004448.4(ERBB2):c.643+48G>A",
+          "clinicalSignificance": "",
+          "traits": [],
+          "gene": "ERBB2",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4420941/"
+        }
+      ],
+      "ensemblInfo": {
+        "id": "ENSG00000141736",
+        "displayName": "ERBB2",
+        "description": "erb-b2 receptor tyrosine kinase 2 [Source:HGNC Symbol;Acc:HGNC:3430]",
+        "biotype": "protein_coding",
+        "chromosome": "17",
+        "start": 39687914,
+        "end": 39730426,
+        "strand": 1,
+        "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000141736"
+      },
+      "uniprotInfo": {
+        "accession": "P04626",
+        "proteinName": "Receptor tyrosine-protein kinase erbB-2",
+        "geneName": "ERBB2",
+        "functionSummary": "Protein tyrosine kinase that is part of several cell surface receptor complexes, but that apparently needs a coreceptor for ligand binding. Essential component of a neuregulin-receptor complex, although neuregulins do not interact with it alone. GP30 is a potential ligand for this receptor. Regulates outgrowth and stabilization of peripheral microtubules (MTs). Upon ERBB2 activation, the MEMO1-RHOA-DIAPH1 signaling p",
+        "length": 1255,
+        "url": "https://www.uniprot.org/uniprotkb/P04626/entry"
+      },
+      "openTargetsDiseases": [
+        {
+          "id": "MONDO_0005233",
+          "name": "non-small cell lung carcinoma",
+          "score": 77.9,
+          "therapeuticAreas": [
+            "respiratory or thoracic disease",
+            "cancer or benign tumor"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0005233"
+        },
+        {
+          "id": "MONDO_0004992",
+          "name": "cancer",
+          "score": 77.5,
+          "therapeuticAreas": [
+            "cancer or benign tumor"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0004992"
+        },
+        {
+          "id": "MONDO_0001056",
+          "name": "gastric cancer",
+          "score": 72.9,
+          "therapeuticAreas": [
+            "gastrointestinal disease",
+            "cancer or benign tumor"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0001056"
+        },
+        {
+          "id": "MONDO_0004989",
+          "name": "breast carcinoma",
+          "score": 69.7,
+          "therapeuticAreas": [
+            "reproductive system or breast disease",
+            "cancer or benign tumor"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0004989"
+        },
+        {
+          "id": "MONDO_0005036",
+          "name": "gastric adenocarcinoma",
+          "score": 69,
+          "therapeuticAreas": [
+            "gastrointestinal disease",
+            "cancer or benign tumor"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0005036"
+        },
+        {
+          "id": "MONDO_0005070",
+          "name": "neoplasm",
+          "score": 67.8,
+          "therapeuticAreas": [
+            "cancer or benign tumor"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0005070"
+        }
+      ],
+      "openTargetsDrugs": [],
+      "pubchemCompounds": [],
+      "sourceStatuses": [
+        {
+          "source": "NCBI",
+          "status": "ok",
+          "recordCount": 1,
+          "query": "ERBB2",
+          "latencyMs": 761,
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2064"
+        },
+        {
+          "source": "ClinVar",
+          "status": "ok",
+          "recordCount": 5,
+          "query": "ERBB2",
+          "latencyMs": 1120,
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/?term=ERBB2"
+        },
+        {
+          "source": "Ensembl",
+          "status": "ok",
+          "recordCount": 1,
+          "query": "ERBB2",
+          "latencyMs": 2281,
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000141736"
+        },
+        {
+          "source": "UniProt",
+          "status": "ok",
+          "recordCount": 1,
+          "query": "ERBB2",
+          "latencyMs": 1628,
+          "url": "https://www.uniprot.org/uniprotkb/P04626/entry"
+        },
+        {
+          "source": "OpenTargets",
+          "status": "ok",
+          "recordCount": 6,
+          "query": "ENSG00000141736",
+          "latencyMs": 350,
+          "url": "https://platform.opentargets.org/target/ENSG00000141736"
+        },
+        {
+          "source": "PubChem",
+          "status": "empty",
+          "recordCount": 0,
+          "query": "",
+          "latencyMs": 0,
+          "url": "https://pubchem.ncbi.nlm.nih.gov/"
+        }
+      ]
+    },
+    "aiModelUsed": "gemini-helium",
+    "aiError": null,
+    "durationSeconds": 90.8,
+    "stage1": {
+      "matchedGene": "ERBB2",
+      "matchedRefSeq": "NM_004448.4",
+      "chromosome": "17q12 (39,687,914-39,730,426)",
+      "sequenceQuality": "Identifier-only query (ERBB2); no raw FASTA/VCF sequence provided. Analysis relies on live NCBI, Ensembl, UniProt, ClinVar, and Open Targets reference records.",
+      "structuralFindings": [
+        "Gene encodes a 1,255-amino-acid receptor tyrosine kinase (UniProt: P04626, Ensembl: ENSG00000141736) lacking an autonomous ligand-binding domain.",
+        "Functions as a preferred heterodimerization partner with other ligand-bound EGFR/ERBB family members to amplify downstream signaling.",
+        "ClinVar highlights copy-number gain involving 17q12-21.2 (chr17:33220181-39572233)x3, a classic oncogenic amplification locus encompassing ERBB2.",
+        "Loss-of-function variants (nonsense and canonical splice-site deletion) are linked to autosomal recessive familial visceral neuropathy 2."
+      ],
+      "variantInterpretations": [
+        {
+          "variant": "c.1018C>T (p.Arg340Ter)",
+          "hgvs": "NM_004448.4(ERBB2):c.1018C>T (p.Arg340Ter)",
+          "rsId": "Not provided",
+          "effect": "Nonsense (premature termination codon)",
+          "clinicalSignificance": "Pathogenic",
+          "alleleFrequency": "Rare (germline)",
+          "evidence": "ClinVar ID 4890661; associated with Visceral neuropathy, familial, 2, autosomal recessive."
+        },
+        {
+          "variant": "c.3412+1_3412+13del",
+          "hgvs": "NM_004448.4(ERBB2):c.3412+1_3412+13del",
+          "rsId": "Not provided",
+          "effect": "Canonical splice donor site deletion",
+          "clinicalSignificance": "Likely pathogenic",
+          "alleleFrequency": "Rare (germline)",
+          "evidence": "ClinVar ID 4890660; associated with Visceral neuropathy, familial, 2, autosomal recessive."
+        },
+        {
+          "variant": "17q12-21.2 duplication",
+          "hgvs": "GRCh37/hg19 17q12-21.2(chr17:33220181-39572233)x3",
+          "rsId": "Not provided",
+          "effect": "Copy number gain / gene amplification",
+          "clinicalSignificance": "Pathogenic",
+          "alleleFrequency": "Not provided",
+          "evidence": "ClinVar ID 4682915; structural duplication spanning the ERBB2/17q12 locus."
+        },
+        {
+          "variant": "c.2264T>G (p.Leu755Trp)",
+          "hgvs": "NM_004448.4(ERBB2):c.2264T>G (p.Leu755Trp)",
+          "rsId": "Not provided",
+          "effect": "Missense substitution in the kinase domain",
+          "clinicalSignificance": "Not provided / VUS in current record",
+          "alleleFrequency": "Not provided",
+          "evidence": "ClinVar ID 4420957; affects conserved residue L755 within the catalytic domain."
+        }
+      ],
+      "analysisSummary": "ERBB2 (HER2) is a well-characterized proto-oncogene on chromosome 17q12. Because this submission is a gene identifier without patient-specific sequence reads, both somatic gain-of-function oncogenic drivers (amplification and kinase-domain missense mutations such as p.Leu755Trp) and rare germline loss-of-function ClinVar alleles (p.Arg340Ter, c.3412+1_3412+13del) are cataloged."
+    },
+    "stage2": {
+      "primaryDisease": {
+        "name": "Breast carcinoma (HER2-positive)",
+        "confidencePercent": 88,
+        "omimId": "114480",
+        "inheritance": "Somatic (acquired); rare germline susceptibility",
+        "clinicalSignificance": "Pathogenic oncogenic driver",
+        "mechanismSummary": "ERBB2 gene amplification and overexpression promote constitutive heterodimerization with ERBB3/EGFR, driving sustained PI3K/AKT and RAS/RAF/MAPK signaling, cell proliferation, and survival.",
+        "keyPhenotypes": [
+          "Aggressive tumor proliferation",
+          "HER2 protein overexpression / 17q12 amplification",
+          "Activation of PI3K/AKT and MAPK pathways",
+          "High responsiveness to targeted anti-HER2 therapy"
+        ]
+      },
+      "differentialDiseases": [
+        {
+          "name": "Non-small cell lung carcinoma (NSCLC)",
+          "confidencePercent": 82,
+          "omimId": "211980",
+          "rationale": "Highest Open Targets association score (77.9); driven primarily by ERBB2 exon 20 insertions, kinase-domain mutations, and amplifications.",
+          "associationSource": "Open Targets (MONDO_0005233)"
+        },
+        {
+          "name": "Gastric cancer / gastric adenocarcinoma",
+          "confidencePercent": 78,
+          "omimId": "613659",
+          "rationale": "Strong Open Targets association (72.9 and 69.0); ERBB2 amplification/overexpression is a validated predictive biomarker for anti-HER2 therapy.",
+          "associationSource": "Open Targets (MONDO_0001056, MONDO_0005036)"
+        },
+        {
+          "name": "Visceral neuropathy, familial, 2, autosomal recessive",
+          "confidencePercent": 64,
+          "omimId": "619922",
+          "rationale": "Directly linked to germline pathogenic/likely pathogenic loss-of-function variants (p.Arg340Ter and c.3412+1_3412+13del) in ClinVar.",
+          "associationSource": "ClinVar (4890661, 4890660)"
+        }
+      ],
+      "biomarkerPathways": [
+        "ERBB2/HER2 receptor tyrosine kinase signaling",
+        "PI3K/AKT/mTOR survival pathway",
+        "RAS/RAF/MEK/ERK (MAPK) proliferation pathway",
+        "MEMO1-RHOA-DIAPH1 microtubule stabilization pathway"
+      ]
+    },
+    "stage3": {
+      "strategySummary": "Because no Open Targets drug or PubChem compound records were returned in the payload, therapeutic recommendations reflect standard-of-care FDA-approved ERBB2/HER2-targeted biologics, antibody-drug conjugates (ADCs), and small-molecule tyrosine kinase inhibitors (TKIs) aligned with the ERBB2 amplification and kinase-domain signaling mechanism.",
+      "drugs": [
+        {
+          "name": "Trastuzumab",
+          "cid": null,
+          "molecularFormula": "—",
+          "molecularWeight": "—",
+          "iupacName": "",
+          "smiles": "",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Standard of Care",
+          "target": "ERBB2 (HER2) extracellular domain IV",
+          "mechanism": "Humanized monoclonal antibody that inhibits HER2-mediated signaling and induces antibody-dependent cellular cytotoxicity (ADCC).",
+          "efficacyScore": 94,
+          "suitabilityRationale": "Foundational targeted therapy for HER2-amplified breast carcinoma and gastric adenocarcinoma.",
+          "pharmacogenomicNote": "Requires confirmed HER2 overexpression (IHC 3+ or IHC 2+/ISH+) prior to initiation; monitor left ventricular ejection fraction.",
+          "pubchemUrl": null,
+          "imageUrl": null,
+          "source": "Unified AI"
+        },
+        {
+          "name": "Trastuzumab deruxtecan (T-DXd)",
+          "cid": null,
+          "molecularFormula": "—",
+          "molecularWeight": "—",
+          "iupacName": "",
+          "smiles": "",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Standard of Care",
+          "target": "ERBB2 (HER2) / Topoisomerase I",
+          "mechanism": "HER2-directed antibody-drug conjugate delivering a potent topoisomerase I inhibitor payload with bystander effect.",
+          "efficacyScore": 96,
+          "suitabilityRationale": "High efficacy across HER2-positive breast cancer, gastric cancer, and ERBB2-mutant NSCLC.",
+          "pharmacogenomicNote": "Effective even in HER2-low and selected ERBB2-mutant tumors; monitor closely for interstitial lung disease (ILD).",
+          "pubchemUrl": null,
+          "imageUrl": null,
+          "source": "Unified AI"
+        },
+        {
+          "name": "Pertuzumab",
+          "cid": null,
+          "molecularFormula": "—",
+          "molecularWeight": "—",
+          "iupacName": "",
+          "smiles": "",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Standard of Care",
+          "target": "ERBB2 (HER2) extracellular domain II",
+          "mechanism": "Monoclonal antibody that blocks HER2 heterodimerization with other ERBB family members (e.g., ERBB3).",
+          "efficacyScore": 89,
+          "suitabilityRationale": "Directly counteracts ERBB2's core heterodimerization mechanism when combined with trastuzumab.",
+          "pharmacogenomicNote": "Used in dual anti-HER2 blockade for HER2-positive breast cancer.",
+          "pubchemUrl": null,
+          "imageUrl": null,
+          "source": "Unified AI"
+        },
+        {
+          "name": "Tucatinib",
+          "cid": null,
+          "molecularFormula": "—",
+          "molecularWeight": "—",
+          "iupacName": "",
+          "smiles": "",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Standard of Care",
+          "target": "ERBB2 (HER2) intracellular tyrosine kinase domain",
+          "mechanism": "Highly selective reversible small-molecule HER2 tyrosine kinase inhibitor with CNS penetration.",
+          "efficacyScore": 87,
+          "suitabilityRationale": "Inhibits downstream PI3K/AKT and MAPK phosphorylation and is active against brain metastases.",
+          "pharmacogenomicNote": "Metabolized predominantly by CYP2C8; avoid strong CYP2C8 inhibitors or CYP3A4 inducers.",
+          "pubchemUrl": null,
+          "imageUrl": null,
+          "source": "Unified AI"
+        },
+        {
+          "name": "Neratinib",
+          "cid": null,
+          "molecularFormula": "—",
+          "molecularWeight": "—",
+          "iupacName": "",
+          "smiles": "",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Standard of Care",
+          "target": "ERBB2 (HER2), EGFR, ERBB4",
+          "mechanism": "Irreversible pan-ERBB tyrosine kinase inhibitor that covalently binds the ATP-binding pocket.",
+          "efficacyScore": 82,
+          "suitabilityRationale": "Useful in extended adjuvant HER2-positive breast cancer and selected ERBB2 kinase-domain missense mutations (e.g., L755).",
+          "pharmacogenomicNote": "Certain L755 substitutions (such as L755S/L755W) may show altered TKI sensitivity; verify functional resistance profiles.",
+          "pubchemUrl": null,
+          "imageUrl": null,
+          "source": "Unified AI"
+        }
+      ],
+      "precisionMedicineNotes": [
+        "Confirm somatic vs. germline status: ERBB2 amplification/missense mutations guide oncology therapy, whereas biallelic loss-of-function alleles require genetic counseling for familial visceral neuropathy.",
+        "Perform IHC/ISH testing or NGS copy-number assessment to verify ERBB2 biomarker eligibility before initiating anti-HER2 regimens.",
+        "Monitor for cardiac toxicity (LVEF decline) with monoclonal antibodies and ADCs, and ILD with trastuzumab deruxtecan."
+      ]
+    }
+  },
+  {
+    "id": "gw-1798646910375-e0a22e",
+    "timestamp": "2026-12-30T16:08:30.375Z",
+    "sampleLabel": "CFTR deltaF508 test",
+    "dataset": {
+      "rawInput": ">CFTR_exon11\nGGCACCATTAAAGAAAATATCATTGGTGTTTCCTATGATGAATATAGATACAGAAGCGTCATCAAAGCATGCCAACTAGAAGAG",
+      "format": "fasta",
+      "header": "CFTR_exon11",
+      "sequence": "GGCACCATTAAAGAAAATATCATTGGTGTTTCCTATGATGAATATAGATACAGAAGCGTCATCAAAGCATGCCAACTAGAAGAG",
+      "vcfRecords": [],
+      "identifier": ">CFTR_exon11",
+      "length": 84,
+      "gcContent": 36.9,
+      "atContent": 63.1,
+      "baseCounts": {
+        "G": 17,
+        "C": 14,
+        "A": 33,
+        "T": 20
+      },
+      "molecularWeightDa": 26003.1,
+      "meltingTempC": 72,
+      "complexityScore": 1.92,
+      "translatedProtein": "GTIKENIIGVSYDEYRYRSVIKACQLEE",
+      "cagRepeatCount": null
+    },
+    "alignment": {
+      "geneSymbol": "CFTR",
+      "refSeqId": "NM_000492.4",
+      "identityPercent": 96.55,
+      "coveragePercent": 100,
+      "score": 159,
+      "matches": 84,
+      "mismatches": 0,
+      "gaps": 3,
+      "queryAligned": "GGCACCATTAAAGAAAATATCA---TTGGTGTTTCCTATGATGAATATAGATACAGAAGCGTCATCAAAGCATGCCAACTAGAAGAG",
+      "matchLine": "||||||||||||||||||||||   ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||",
+      "refAligned": "GGCACCATTAAAGAAAATATCATCTTTGGTGTTTCCTATGATGAATATAGATACAGAAGCGTCATCAAAGCATGCCAACTAGAAGAG",
+      "refStartPos": 1,
+      "refEndPos": 87,
+      "detectedMismatches": [
+        {
+          "position": 23,
+          "refBase": "TCT",
+          "queryBase": "-",
+          "type": "deletion",
+          "knownVariant": {
+            "id": "cftr-f508del",
+            "hgvsC": "c.1521_1523delCTT",
+            "hgvsP": "p.Phe508del",
+            "rsId": "rs113993960",
+            "position": 24,
+            "ref": "CTT",
+            "alt": "-",
+            "consequence": "Inframe deletion",
+            "clinicalSignificance": "Pathogenic",
+            "disease": "Cystic Fibrosis",
+            "omimId": "219700",
+            "inheritance": "Autosomal recessive",
+            "alleleFrequency": "0.0089 (gnomAD global)"
+          }
+        }
+      ],
+      "matchedKnownVariants": [
+        {
+          "id": "cftr-f508del",
+          "hgvsC": "c.1521_1523delCTT",
+          "hgvsP": "p.Phe508del",
+          "rsId": "rs113993960",
+          "position": 24,
+          "ref": "CTT",
+          "alt": "-",
+          "consequence": "Inframe deletion",
+          "clinicalSignificance": "Pathogenic",
+          "disease": "Cystic Fibrosis",
+          "omimId": "219700",
+          "inheritance": "Autosomal recessive",
+          "alleleFrequency": "0.0089 (gnomAD global)"
+        }
+      ],
+      "isRepeatExpansion": false
+    },
+    "topMatches": [
+      {
+        "geneSymbol": "CFTR",
+        "refSeqId": "NM_000492.4",
+        "identityPercent": 96.55,
+        "coveragePercent": 100,
+        "score": 159,
+        "matches": 84,
+        "mismatches": 0,
+        "gaps": 3,
+        "queryAligned": "GGCACCATTAAAGAAAATATCA---TTGGTGTTTCCTATGATGAATATAGATACAGAAGCGTCATCAAAGCATGCCAACTAGAAGAG",
+        "matchLine": "||||||||||||||||||||||   ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||",
+        "refAligned": "GGCACCATTAAAGAAAATATCATCTTTGGTGTTTCCTATGATGAATATAGATACAGAAGCGTCATCAAAGCATGCCAACTAGAAGAG",
+        "refStartPos": 1,
+        "refEndPos": 87,
+        "detectedMismatches": [
+          {
+            "position": 23,
+            "refBase": "TCT",
+            "queryBase": "-",
+            "type": "deletion",
+            "knownVariant": {
+              "id": "cftr-f508del",
+              "hgvsC": "c.1521_1523delCTT",
+              "hgvsP": "p.Phe508del",
+              "rsId": "rs113993960",
+              "position": 24,
+              "ref": "CTT",
+              "alt": "-",
+              "consequence": "Inframe deletion",
+              "clinicalSignificance": "Pathogenic",
+              "disease": "Cystic Fibrosis",
+              "omimId": "219700",
+              "inheritance": "Autosomal recessive",
+              "alleleFrequency": "0.0089 (gnomAD global)"
+            }
+          }
+        ],
+        "matchedKnownVariants": [
+          {
+            "id": "cftr-f508del",
+            "hgvsC": "c.1521_1523delCTT",
+            "hgvsP": "p.Phe508del",
+            "rsId": "rs113993960",
+            "position": 24,
+            "ref": "CTT",
+            "alt": "-",
+            "consequence": "Inframe deletion",
+            "clinicalSignificance": "Pathogenic",
+            "disease": "Cystic Fibrosis",
+            "omimId": "219700",
+            "inheritance": "Autosomal recessive",
+            "alleleFrequency": "0.0089 (gnomAD global)"
+          }
+        ],
+        "isRepeatExpansion": false
+      },
+      {
+        "geneSymbol": "HTT",
+        "refSeqId": "NM_002111.8",
+        "identityPercent": 56.99,
+        "coveragePercent": 53.3,
+        "score": 12,
+        "matches": 53,
+        "mismatches": 26,
+        "gaps": 14,
+        "queryAligned": "GGC-ACCAT--TAAAGAAAAT--A-TCATTGGTGTTTCCT-ATGATGAATATAGATACAGAAGCGTCATCA-AAGCATGCCAACTAGAAG-AG",
+        "matchLine": "||| |||×|  ×||||×××||  | ×|×||×|×| |×||| |×| |×××|××||×××|||×|||××||×|| ×|||| | ||×| ||×|| ||",
+        "refAligned": "GGCGACCCTGGAAAAGCTGATGAAGGCCTTCGAG-TCCCTCAAG-TCCTTCCAGCAGCAGCAGCAGCAGCAGCAGCA-G-CAGC-AGCAGCAG",
+        "refStartPos": 3,
+        "refEndPos": 90,
+        "detectedMismatches": [
+          {
+            "position": 6,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 10,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 12,
+            "refBase": "GG",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 14,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 19,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 20,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 21,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 24,
+            "refBase": "GA",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 27,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 28,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 30,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 33,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 35,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 37,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 38,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 42,
+            "refBase": "C",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 44,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 46,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 47,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 48,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 49,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 51,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 52,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 55,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 56,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 57,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 61,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 65,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 66,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 69,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 72,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 73,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 78,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 79,
+            "refBase": "-",
+            "queryBase": "C",
+            "type": "insertion"
+          },
+          {
+            "position": 81,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 83,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 85,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 88,
+            "refBase": "C",
+            "queryBase": "-",
+            "type": "deletion"
+          }
+        ],
+        "matchedKnownVariants": [],
+        "isRepeatExpansion": false
+      },
+      {
+        "geneSymbol": "BRAF",
+        "refSeqId": "NM_004333.6",
+        "identityPercent": 55.56,
+        "coveragePercent": 53.6,
+        "score": 6,
+        "matches": 50,
+        "mismatches": 26,
+        "gaps": 14,
+        "queryAligned": "GGCACCA-TTAAAG-AAAATATC-ATTG-GTGTTTCCTATGATGAATATAGATACAGAAG-CGTCATCAAAGCATGCCAACTAG-AAGAG",
+        "matchLine": "|| ×|×| ×||×|| ×||||×|| ||×| |||××|||×||×| |  | |×|| ||||××| |×××||| ×|×××||×××| |×| ||||×",
+        "refAligned": "GG-TCTAGCTACAGTGAAATCTCGATGGAGTGGGTCCCATCA-G--T-TTGA-ACAGTTGTCTGGATC-CATTTTGTGGA-TGGTAAGAA",
+        "refStartPos": 1,
+        "refEndPos": 82,
+        "detectedMismatches": [
+          {
+            "position": 3,
+            "refBase": "-",
+            "queryBase": "C",
+            "type": "insertion"
+          },
+          {
+            "position": 3,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 5,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 7,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 8,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 11,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 14,
+            "refBase": "T",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 15,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution",
+            "knownVariant": {
+              "id": "braf-v600e",
+              "hgvsC": "c.1799T>A",
+              "hgvsP": "p.Val600Glu",
+              "rsId": "rs113488022",
+              "position": 14,
+              "ref": "T",
+              "alt": "A",
+              "consequence": "Missense activating variant",
+              "clinicalSignificance": "Pathogenic",
+              "disease": "Cutaneous Melanoma / Colorectal Cancer",
+              "omimId": "155600",
+              "inheritance": "Somatic",
+              "alleleFrequency": "Somatic driver (~50% melanomas)"
+            }
+          },
+          {
+            "position": 20,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 23,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 26,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 28,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 32,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 33,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 37,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 40,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 42,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 43,
+            "refBase": "-",
+            "queryBase": "AA",
+            "type": "insertion"
+          },
+          {
+            "position": 44,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 45,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 48,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 52,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 53,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 55,
+            "refBase": "T",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 57,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 58,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 59,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 63,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 63,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 65,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 66,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 67,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 70,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 71,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 72,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 74,
+            "refBase": "-",
+            "queryBase": "C",
+            "type": "insertion"
+          },
+          {
+            "position": 75,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 77,
+            "refBase": "T",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 82,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          }
+        ],
+        "matchedKnownVariants": [
+          {
+            "id": "braf-v600e",
+            "hgvsC": "c.1799T>A",
+            "hgvsP": "p.Val600Glu",
+            "rsId": "rs113488022",
+            "position": 14,
+            "ref": "T",
+            "alt": "A",
+            "consequence": "Missense activating variant",
+            "clinicalSignificance": "Pathogenic",
+            "disease": "Cutaneous Melanoma / Colorectal Cancer",
+            "omimId": "155600",
+            "inheritance": "Somatic",
+            "alleleFrequency": "Somatic driver (~50% melanomas)"
+          }
+        ],
+        "isRepeatExpansion": false
+      },
+      {
+        "geneSymbol": "TP53",
+        "refSeqId": "NM_000546.6",
+        "identityPercent": 53.93,
+        "coveragePercent": 60.3,
+        "score": 5,
+        "matches": 48,
+        "mismatches": 32,
+        "gaps": 9,
+        "queryAligned": "GGCACCATTA-A--AGAAAATATCATTGGT-GTTTCCTATGATGAATATAG-ATACAGAAGCGTCATCAAAGCATGCCAACTAGAAGAG",
+        "matchLine": "××||×|||×| |  ×|||×|×××||×|||| ×|×|×||××||×|×| |×|| ×|××||××|||| ×|××××||×||×|  ||×|×||||",
+        "refAligned": "ACCATCATCACACTGGAAGACTCCAGTGGTAATCTACTGGGACGGA-ACAGCTTTGAGGTGCGT-GTTTGTGCCTGTC--CTGGGAGAG",
+        "refStartPos": 28,
+        "refEndPos": 112,
+        "detectedMismatches": [
+          {
+            "position": 28,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 29,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 32,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 36,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 38,
+            "refBase": "C",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 40,
+            "refBase": "CT",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 42,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 46,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 48,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 49,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 50,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 53,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 58,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 59,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 61,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 63,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 66,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 67,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 70,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 72,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 74,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 75,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 78,
+            "refBase": "C",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 79,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 81,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 82,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 85,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 86,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 91,
+            "refBase": "-",
+            "queryBase": "C",
+            "type": "insertion"
+          },
+          {
+            "position": 91,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 93,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 94,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 95,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 96,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 99,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 102,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 104,
+            "refBase": "-",
+            "queryBase": "AA",
+            "type": "insertion"
+          },
+          {
+            "position": 106,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 108,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          }
+        ],
+        "matchedKnownVariants": [],
+        "isRepeatExpansion": false
+      },
+      {
+        "geneSymbol": "EGFR",
+        "refSeqId": "NM_005228.5",
+        "identityPercent": 55.21,
+        "coveragePercent": 60.5,
+        "score": 1,
+        "matches": 53,
+        "mismatches": 24,
+        "gaps": 19,
+        "queryAligned": "GGCACCATTAAAGAAAATATCATTGGTGTTTCC-TA-TGATGAATATAGATACAG-AAGCGT--CAT-CA-AAGCATGCCAA----CTA-GAAGAG",
+        "matchLine": "|×||××||×|×||   || |  ||||××|××|| ×| ||×||××|×××|| |×|| |||××|  ||| || |||×|×||×||    ||| ×|||×|",
+        "refAligned": "GTCAAGATCACAG---AT-T--TTGGGCTGGCCAAACTGCTGGGTGCGGA-AGAGAAAGAATACCATGCAGAAGGAGGCAAAGTGCCTATCAAGTG",
+        "refStartPos": 4,
+        "refEndPos": 92,
+        "detectedMismatches": [
+          {
+            "position": 5,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 8,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 9,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 12,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 14,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 17,
+            "refBase": "-",
+            "queryBase": "AAA",
+            "type": "insertion"
+          },
+          {
+            "position": 19,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 20,
+            "refBase": "-",
+            "queryBase": "CA",
+            "type": "insertion"
+          },
+          {
+            "position": 24,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 25,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 27,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 28,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 31,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 32,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 34,
+            "refBase": "C",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 37,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 40,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 41,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 43,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 44,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 45,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 48,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 49,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 52,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 56,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 57,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 59,
+            "refBase": "AC",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 64,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 67,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 71,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 73,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 76,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 79,
+            "refBase": "GTGC",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 86,
+            "refBase": "T",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 87,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 91,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          }
+        ],
+        "matchedKnownVariants": [],
+        "isRepeatExpansion": false
+      }
+    ],
+    "matchedReference": {
+      "symbol": "CFTR",
+      "name": "CF Transmembrane Conductance Regulator",
+      "chromosome": "7q31.2",
+      "refSeqId": "NM_000492.4",
+      "ensemblId": "ENSG00000001626",
+      "uniprotId": "P13569",
+      "omimId": "602421",
+      "category": "Pulmonary & Genetic",
+      "summary": "Encodes an ATP-gated chloride and bicarbonate channel across epithelial cell membranes. Loss of function thickens airway and exocrine secretions.",
+      "referenceSequence": "GGCACCATTAAAGAAAATATCATCTTTGGTGTTTCCTATGATGAATATAGATACAGAAGCGTCATCAAAGCATGCCAACTAGAAGAG",
+      "proteinDomain": "Exon 11 · Nucleotide-binding domain 1 (NBD1, around Phe508)",
+      "sequenceType": "dna",
+      "variants": [
+        {
+          "id": "cftr-f508del",
+          "hgvsC": "c.1521_1523delCTT",
+          "hgvsP": "p.Phe508del",
+          "rsId": "rs113993960",
+          "position": 24,
+          "ref": "CTT",
+          "alt": "-",
+          "consequence": "Inframe deletion",
+          "clinicalSignificance": "Pathogenic",
+          "disease": "Cystic Fibrosis",
+          "omimId": "219700",
+          "inheritance": "Autosomal recessive",
+          "alleleFrequency": "0.0089 (gnomAD global)"
+        },
+        {
+          "id": "cftr-i507del",
+          "hgvsC": "c.1519_1521delATC",
+          "hgvsP": "p.Ile507del",
+          "rsId": "rs121908745",
+          "position": 21,
+          "ref": "ATC",
+          "alt": "-",
+          "consequence": "Inframe deletion",
+          "clinicalSignificance": "Pathogenic",
+          "disease": "Cystic Fibrosis",
+          "omimId": "219700",
+          "inheritance": "Autosomal recessive",
+          "alleleFrequency": "0.0002 (gnomAD global)"
+        }
+      ],
+      "associatedDiseases": [
+        {
+          "name": "Cystic Fibrosis",
+          "omimId": "219700",
+          "inheritance": "Autosomal recessive",
+          "description": "Multi-organ disorder causing misfolding and ER degradation of CFTR, leading to progressive pulmonary disease and pancreatic insufficiency."
+        },
+        {
+          "name": "Congenital Bilateral Absence of Vas Deferens",
+          "omimId": "277180",
+          "inheritance": "Autosomal recessive",
+          "description": "CFTR-related reproductive phenotype presenting with obstructive azoospermia."
+        }
+      ],
+      "drugs": [
+        {
+          "name": "Elexacaftor",
+          "role": "CFTR folding corrector",
+          "mechanism": "Stabilizes transmembrane domains of F508del-CFTR to rescue trafficking to the epithelial surface.",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "CFTR (F508del)",
+          "fallbackCid": 134587348
+        },
+        {
+          "name": "Tezacaftor",
+          "role": "CFTR folding corrector",
+          "mechanism": "Binds NBD1/MSD1 interface to improve protein folding and maturation.",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "CFTR",
+          "fallbackCid": 46199640
+        },
+        {
+          "name": "Ivacaftor",
+          "role": "CFTR channel potentiator",
+          "mechanism": "Increases open probability of surface-localized CFTR chloride channels.",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "CFTR",
+          "fallbackCid": 16220172
+        },
+        {
+          "name": "Lumacaftor",
+          "role": "CFTR corrector",
+          "mechanism": "Assists cellular processing and trafficking of mutant F508del-CFTR protein.",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "CFTR",
+          "fallbackCid": 16678941
+        }
+      ]
+    },
+    "liveData": {
+      "ncbiGenes": [
+        {
+          "uid": "1080",
+          "name": "CFTR",
+          "description": "CF transmembrane conductance regulator",
+          "chromosome": "7",
+          "summary": "This gene encodes a member of the ATP-binding cassette (ABC) transporter superfamily. The encoded protein functions as a chloride channel, making it unique among members of this protein family, and controls ion and water secretion and absorption in epithelial tissues. Channel activation is mediated by cycles of regulatory domain phosphorylation, ATP-binding by the nucleotide-binding domains, and ATP hydrolysis. Mutat",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/1080"
+        }
+      ],
+      "clinvarVariants": [
+        {
+          "uid": "634837",
+          "title": "NM_000492.3(CFTR):c.[1521_1523delCTT;3080T>C]",
+          "clinicalSignificance": "Pathogenic",
+          "traits": [
+            "Cystic fibrosis"
+          ],
+          "gene": "CFTR",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/634837/"
+        },
+        {
+          "uid": "7105",
+          "title": "NM_000492.3(CFTR):c.1521_1523del (p.Phe508del)",
+          "clinicalSignificance": "Pathogenic",
+          "traits": [
+            "Cystic fibrosis"
+          ],
+          "gene": "CFTR",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/7105/"
+        }
+      ],
+      "ensemblInfo": null,
+      "uniprotInfo": {
+        "accession": "P13569",
+        "proteinName": "Cystic fibrosis transmembrane conductance regulator",
+        "geneName": "CFTR",
+        "functionSummary": "Epithelial ion channel that plays an important role in the regulation of epithelial ion and water transport and fluid homeostasis (PubMed:26823428). Mediates the transport of chloride ions across the cell membrane (PubMed:10792060, PubMed:11524016, PubMed:11707463, PubMed:12519745, PubMed:12529365, PubMed:12588899, PubMed:12727866, PubMed:15010471, PubMed:17036051, PubMed:1712898, PubMed:17182731, PubMed:19398555, Pu",
+        "length": 1480,
+        "url": "https://www.uniprot.org/uniprotkb/P13569/entry"
+      },
+      "openTargetsDiseases": [
+        {
+          "id": "MONDO_0009061",
+          "name": "cystic fibrosis",
+          "score": 92.1,
+          "therapeuticAreas": [
+            "respiratory or thoracic disease",
+            "genetic, familial or congenital disease"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0009061"
+        },
+        {
+          "id": "MONDO_0010178",
+          "name": "congenital bilateral aplasia of vas deferens from CFTR mutation",
+          "score": 82.4,
+          "therapeuticAreas": [
+            "genetic, familial or congenital disease",
+            "reproductive system or breast disease"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0010178"
+        },
+        {
+          "id": "MONDO_0008185",
+          "name": "hereditary chronic pancreatitis",
+          "score": 71.8,
+          "therapeuticAreas": [
+            "genetic, familial or congenital disease",
+            "endocrine system disorder"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0008185"
+        },
+        {
+          "id": "MONDO_0008887",
+          "name": "bronchiectasis with or without elevated sweat chloride 1",
+          "score": 69.7,
+          "therapeuticAreas": [
+            "genetic, familial or congenital disease",
+            "phenotype"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0008887"
+        },
+        {
+          "id": "MONDO_0018801",
+          "name": "congenital bilateral absence of vas deferens",
+          "score": 59.6,
+          "therapeuticAreas": [
+            "genetic, familial or congenital disease",
+            "reproductive system or breast disease"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0018801"
+        },
+        {
+          "id": "MONDO_0004822",
+          "name": "bronchiectasis",
+          "score": 57.9,
+          "therapeuticAreas": [
+            "genetic, familial or congenital disease",
+            "phenotype"
+          ],
+          "url": "https://platform.opentargets.org/disease/MONDO_0004822"
+        }
+      ],
+      "openTargetsDrugs": [],
+      "pubchemCompounds": [
+        {
+          "name": "Elexacaftor",
+          "cid": 134587348,
+          "molecularFormula": "C26H34F3N7O4S",
+          "molecularWeight": "597.70 g/mol",
+          "iupacName": "N-(1,3-dimethylpyrazol-4-yl)sulfonyl-6-[3-(3,3,3-trifluoro-2,2-dimethylpropoxy)pyrazol-1-yl]-2-[(4S)-2,2,4-trimethylpyrrolidin-1-yl]pyridine-3-carboxamide",
+          "smiles": "CC1CC(N(C1)C2=C(C=CC(=N2)N3C=CC(=N3)OCC(C)(C)C(F)(F)F)C(=O)NS(=O)(=O)C4=CN(N=C4C)C)(C)C",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/134587348",
+          "imageUrl": "/api/pubchem/image/134587348"
+        },
+        {
+          "name": "1-(2,2-Difluoro-1,3-benzodioxol-5-yl)-N-(1-((2R)-2,3-dihydroxypropyl)-6-fluoro-2-(2-hydroxy-1,1-dimethylethyl)-1H-indol-5-yl)cyclopropanecarboxamide",
+          "cid": 46199646,
+          "molecularFormula": "C26H27F3N2O6",
+          "molecularWeight": "520.50 g/mol",
+          "iupacName": "1-(2,2-difluoro-1,3-benzodioxol-5-yl)-N-[1-[(2R)-2,3-dihydroxypropyl]-6-fluoro-2-(1-hydroxy-2-methylpropan-2-yl)indol-5-yl]cyclopropane-1-carboxamide",
+          "smiles": "CC(C)(CO)C1=CC2=CC(=C(C=C2N1CC(CO)O)F)NC(=O)C3(CC3)C4=CC5=C(C=C4)OC(O5)(F)F",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/46199646",
+          "imageUrl": "/api/pubchem/image/46199646"
+        },
+        {
+          "name": "Ivacaftor",
+          "cid": 16220172,
+          "molecularFormula": "C24H28N2O3",
+          "molecularWeight": "392.50 g/mol",
+          "iupacName": "N-(2,4-ditert-butyl-5-hydroxyphenyl)-4-oxo-1H-quinoline-3-carboxamide",
+          "smiles": "CC(C)(C)C1=CC(=C(C=C1NC(=O)C2=CNC3=CC=CC=C3C2=O)O)C(C)(C)C",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/16220172",
+          "imageUrl": "/api/pubchem/image/16220172"
+        },
+        {
+          "name": "Lumacaftor",
+          "cid": 16678941,
+          "molecularFormula": "C24H18F2N2O5",
+          "molecularWeight": "452.40 g/mol",
+          "iupacName": "3-[6-[[1-(2,2-difluoro-1,3-benzodioxol-5-yl)cyclopropanecarbonyl]amino]-3-methyl-2-pyridinyl]benzoic acid",
+          "smiles": "CC1=C(N=C(C=C1)NC(=O)C2(CC2)C3=CC4=C(C=C3)OC(O4)(F)F)C5=CC(=CC=C5)C(=O)O",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/16678941",
+          "imageUrl": "/api/pubchem/image/16678941"
+        }
+      ],
+      "sourceStatuses": [
+        {
+          "source": "NCBI",
+          "status": "ok",
+          "recordCount": 1,
+          "query": "CFTR",
+          "latencyMs": 1148,
+          "url": "https://www.ncbi.nlm.nih.gov/gene/1080"
+        },
+        {
+          "source": "ClinVar",
+          "status": "ok",
+          "recordCount": 2,
+          "query": "rs113993960",
+          "latencyMs": 754,
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/?term=rs113993960"
+        },
+        {
+          "source": "Ensembl",
+          "status": "error",
+          "recordCount": 0,
+          "query": "CFTR",
+          "latencyMs": 4006,
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=CFTR"
+        },
+        {
+          "source": "UniProt",
+          "status": "ok",
+          "recordCount": 1,
+          "query": "CFTR",
+          "latencyMs": 1560,
+          "url": "https://www.uniprot.org/uniprotkb/P13569/entry"
+        },
+        {
+          "source": "OpenTargets",
+          "status": "ok",
+          "recordCount": 6,
+          "query": "ENSG00000001626",
+          "latencyMs": 369,
+          "url": "https://platform.opentargets.org/target/ENSG00000001626"
+        },
+        {
+          "source": "PubChem",
+          "status": "ok",
+          "recordCount": 4,
+          "query": "Elexacaftor, Tezacaftor, Ivacaftor, Lumacaftor",
+          "latencyMs": 1064,
+          "url": "https://pubchem.ncbi.nlm.nih.gov/#query=Elexacaftor"
+        }
+      ]
+    },
+    "aiModelUsed": "gemini-helium",
+    "aiError": null,
+    "durationSeconds": 14.7,
+    "stage1": {
+      "matchedGene": "CFTR",
+      "matchedRefSeq": "NM_000492.4",
+      "chromosome": "7q31.2",
+      "sequenceQuality": "High-quality 84 bp FASTA exon 11 amplicon (GC 36.9%, Tm 72°C, complexity score 1.92) aligning with 100% coverage and 96.55% identity to human CFTR (NM_000492.4).",
+      "structuralFindings": [
+        "In-frame 3 bp deletion (TCT/CTT) at alignment position 23–24 relative to CFTR exon 11 reference sequence (84 matches, 0 mismatches, 3 gaps).",
+        "No repeat expansion detected (cagRepeatCount: null).",
+        "Translated protein snippet (GTIKENIIGVSYDEYRYRSVIKACQLEE) confirms loss of a single phenylalanine residue without frameshift."
+      ],
+      "variantInterpretations": [
+        {
+          "variant": "CFTR c.1521_1523delCTT (p.Phe508del / F508del) in-frame 3-bp deletion",
+          "hgvs": "c.1521_1523delCTT (p.Phe508del) | ClinVar NM_000492.3:c.1521_1523del",
+          "rsId": "rs113993960",
+          "effect": "Inframe deletion resulting in loss of phenylalanine at codon 508 within nucleotide-binding domain 1 (NBD1), causing protein misfolding, retention in the endoplasmic reticulum, and premature proteasomal degradation.",
+          "clinicalSignificance": "Pathogenic",
+          "alleleFrequency": "0.0089 (gnomAD global) | Common pathogenic allele in European ancestry populations",
+          "evidence": "Matched local reference alignment (NM_000492.4), ClinVar Variation ID 7105 (Pathogenic, Cystic fibrosis), and ClinVar Variation ID 634837 (complex allele context)."
+        }
+      ],
+      "analysisSummary": "The submitted CFTR exon 11 sequence (84 bp) aligns uniquely to human CFTR (chromosome 7q31.2, NM_000492.4) with 100% coverage and 96.55% identity. A single canonical 3-base-pair in-frame deletion was detected, corresponding to c.1521_1523delCTT (p.Phe508del, rs113993960). This pathogenic variant impairs CFTR protein folding and epithelial chloride channel trafficking, matching the well-established molecular cause of Cystic Fibrosis."
+    },
+    "stage2": {
+      "primaryDisease": {
+        "name": "Cystic Fibrosis",
+        "confidencePercent": 96,
+        "omimId": "219700",
+        "inheritance": "Autosomal recessive",
+        "clinicalSignificance": "Pathogenic (established founder/common mutation in ClinVar ID 7105 and Open Targets MONDO_0009061 score 92.1).",
+        "mechanismSummary": "The p.Phe508del in-frame deletion in NBD1 of CFTR causes severe misfolding, ER-associated degradation, and loss of functional chloride and bicarbonate transport at the apical epithelial membrane, leading to thick, dehydrated mucus secretions across multiple organ systems.",
+        "keyPhenotypes": [
+          "Chronic progressive obstructive pulmonary disease and bronchiectasis",
+          "Recurrent bacterial respiratory infections (e.g., Pseudomonas aeruginosa, Staphylococcus aureus) and neutrophilic inflammation",
+          "Exocrine pancreatic insufficiency and malabsorption",
+          "Elevated sweat chloride concentration (>60 mmol/L) and male infertility (CBAVD) due to ductal obstruction"
+        ]
+      },
+      "differentialDiseases": [
+        {
+          "name": "Congenital Bilateral Absence of Vas Deferens (CBAVD) from CFTR Mutation",
+          "confidencePercent": 64,
+          "omimId": "277180",
+          "rationale": "CFTR-related reproductive disorder sharing identical autosomal recessive CFTR loss-of-function etiology (typically compound heterozygous F508del with a milder residual-function allele).",
+          "associationSource": "Open Targets (MONDO_0010178, score 82.4; MONDO_0018801, score 59.6) & Stored Human Reference (OMIM 277180)"
+        },
+        {
+          "name": "Hereditary Chronic Pancreatitis (CFTR-related Pancreatitis risk / carrier phenotype in heterozygous F508del or compound genotypes with SPINK1/PRSS1 modifiers).",
+          "confidencePercent": 42,
+          "omimId": "167800",
+          "rationale": "Impaired CFTR-mediated bicarbonate secretion in pancreatic ducts predisposes carriers and compound heterozygotes to recurrent acute and chronic pancreatitis.",
+          "associationSource": "Open Targets (MONDO_0008185, score 71.8)"
+        },
+        {
+          "name": "Bronchiectasis with or without Elevated Sweat Chloride 1",
+          "confidencePercent": 38,
+          "omimId": "211400",
+          "rationale": "Represents a localized pulmonary CFTR-related disorder phenotype featuring chronic airway dilatation and impaired mucociliary clearance.",
+          "associationSource": "Open Targets (MONDO_0008887, score 69.7)"
+        }
+      ],
+      "biomarkerPathways": [
+        "CFTR-mediated cAMP-regulated epithelial chloride (Cl⁻) and bicarbonate (HCO3⁻) ion transport pathway",
+        "Endoplasmic reticulum-associated degradation (ERAD) and ubiquitin-proteasome protein quality control",
+        "Airway surface liquid (ASL) hydration and mucociliary clearance cascade"
+      ]
+    },
+    "stage3": {
+      "strategySummary": "Because p.Phe508del causes both a processing/trafficking defect (class II) and a residual gating defect (class III), the optimal therapeutic strategy combines CFTR correctors (to rescue folding and surface expression) with a CFTR potentiator (to increase channel open probability). Triple-combination modulator therapy (elexacaftor/tezacaftor/ivacaftor) represents the current gold-standard precision regimen.",
+      "drugs": [
+        {
+          "name": "Elexacaftor",
+          "cid": 134587348,
+          "molecularFormula": "C26H34F3N7O4S",
+          "molecularWeight": "597.70 g/mol",
+          "iupacName": "N-(1,3-dimethylpyrazol-4-yl)sulfonyl-6-[3-(3,3,3-trifluoro-2,2-dimethylpropoxy)pyrazol-1-yl]-2-[(4S)-2,2,4-trimethylpyrrolidin-1-yl]pyridine-3-carboxamide",
+          "smiles": "CC1CC(N(C1)C2=C(C=CC(=N2)N3C=CC(=N3)OCC(C)(C)C(F)(F)F)C(=O)NS(=O)(=O)C4=CN(N=C4C)C)(C)C",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "CFTR (F508del) — TMD1/TMD2/lasso interface",
+          "mechanism": "Next-generation CFTR corrector that stabilizes transmembrane domains of F508del-CFTR, synergistically rescuing protein folding and trafficking to the epithelial cell surface when combined with tezacaftor and ivacaftor.",
+          "efficacyScore": 96,
+          "suitabilityRationale": "Core component of FDA-approved triple therapy (Trikafta/Kaftrio) specifically indicated for patients with at least one F508del allele; achieves superior clinical improvements in ppFEV1 and sweat chloride reduction.",
+          "pharmacogenomicNote": "Metabolized primarily via CYP3A4/5; requires dose reduction with strong CYP3A inhibitors and avoidance of strong CYP3A inducers. Linked to PubChem CID 134587348.",
+          "pubchemUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/134587348",
+          "imageUrl": "/api/pubchem/image/134587348",
+          "source": "PubChem"
+        },
+        {
+          "name": "Tezacaftor",
+          "cid": 46199640,
+          "molecularFormula": "—",
+          "molecularWeight": "—",
+          "iupacName": "",
+          "smiles": "",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "CFTR (NBD1/MSD1 interface; PubChem CID 46199646 analog scaffold confirmed in database match).",
+          "mechanism": "First-generation CFTR corrector that binds the NBD1/MSD1 interface to improve protein maturation and reduce premature ER degradation of F508del-CFTR.",
+          "efficacyScore": 92,
+          "suitabilityRationale": "Provides complementary folding stabilization to elexacaftor in triple therapy and forms the backbone of tezacaftor/ivacaftor (Symdeko) for F508del homozygotes or eligible residual-function heterozygotes.",
+          "pharmacogenomicNote": "Fewer CYP3A4 drug-drug interactions and lower respiratory adverse-event rates than lumacaftor. Metabolized by CYP3A4 to M1 active metabolite.",
+          "pubchemUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/46199640",
+          "imageUrl": "/api/pubchem/image/46199640",
+          "source": "Curated"
+        },
+        {
+          "name": "Ivacaftor",
+          "cid": 16220172,
+          "molecularFormula": "C24H28N2O3",
+          "molecularWeight": "392.50 g/mol",
+          "iupacName": "N-(2,4-ditert-butyl-5-hydroxyphenyl)-4-oxo-1H-quinoline-3-carboxamide",
+          "smiles": "CC(C)(C)C1=CC(=C(C=C1NC(=O)C2=CNC3=CC=CC=C3C2=O)O)C(C)(C)C",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "CFTR chloride channel (surface-localized gating domain).",
+          "mechanism": "CFTR potentiator that binds to the transmembrane region to increase the open probability (gating) of CFTR channels once delivered to the apical membrane.",
+          "efficacyScore": 94,
+          "suitabilityRationale": "Essential co-therapy paired with correctors (elexacaftor/tezacaftor or lumacaftor) to maximize chloride transport through rescued F508del-CFTR channels; monotherapy is insufficient for F508del alone.",
+          "pharmacogenomicNote": "CYP3A4 substrate; administer with fat-containing food to significantly enhance oral bioavailability. Linked to PubChem CID 16220172.",
+          "pubchemUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/16220172",
+          "imageUrl": "/api/pubchem/image/16220172",
+          "source": "PubChem"
+        },
+        {
+          "name": "Lumacaftor",
+          "cid": 16678941,
+          "molecularFormula": "C24H18F2N2O5",
+          "molecularWeight": "452.40 g/mol",
+          "iupacName": "3-[6-[[1-(2,2-difluoro-1,3-benzodioxol-5-yl)cyclopropanecarbonyl]amino]-3-methyl-2-pyridinyl]benzoic acid",
+          "smiles": "CC1=C(N=C(C=C1)NC(=O)C2(CC2)C3=CC4=C(C=C3)OC(O4)(F)F)C5=CC(=CC=C5)C(=O)O",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "CFTR (F508del) — NBD1/ICL4 folding interface.",
+          "mechanism": "CFTR corrector that assists cellular processing and trafficking of mutant F508del-CFTR protein to the plasma membrane.",
+          "efficacyScore": 78,
+          "suitabilityRationale": "Approved in dual combination with ivacaftor (Orkambi) specifically for F508del homozygous patients; less potent and carries higher CYP3A4 interaction liability than elexacaftor/tezacaftor regimens.",
+          "pharmacogenomicNote": "Strong CYP3A inducer that markedly lowers ivacaftor systemic exposure, requiring higher ivacaftor dosing. Linked to PubChem CID 16678941.",
+          "pubchemUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/16678941",
+          "imageUrl": "/api/pubchem/image/16678941",
+          "source": "PubChem"
+        }
+      ],
+      "precisionMedicineNotes": [
+        "Confirm zygosity (homozygous vs. compound heterozygous F508del) by sequencing the full CFTR coding region and splice sites, since autosomal recessive disease expression and modulator eligibility depend on both alleles.",
+        "Triple-combination therapy (elexacaftor/tezacaftor/ivacaftor) is indicated for patients carrying at least one F508del allele and should be initiated with baseline liver function monitoring (ALT/AST/bilirubin) and periodic ophthalmologic screening in pediatric patients.",
+        "Review concomitant medications for CYP3A4 inhibitors/inducers before prescribing any CFTR modulator regimen."
+      ]
+    }
+  },
+  {
+    "id": "gw-1798646411845-91dee3",
+    "timestamp": "2026-12-30T16:00:11.845Z",
+    "sampleLabel": "HBB test",
+    "dataset": {
+      "rawInput": ">HBB_mut\nATGGTGCATCTGACTCCTGTGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+      "format": "fasta",
+      "header": "HBB_mut",
+      "sequence": "ATGGTGCATCTGACTCCTGTGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+      "vcfRecords": [],
+      "identifier": ">HBB_mut",
+      "length": 92,
+      "gcContent": 58.7,
+      "atContent": 41.3,
+      "baseCounts": {
+        "A": 16,
+        "T": 22,
+        "G": 36,
+        "C": 18
+      },
+      "molecularWeightDa": 28698.6,
+      "meltingTempC": 81.7,
+      "complexityScore": 1.923,
+      "translatedProtein": "MVHLTPVEKSAVTALWGKVNVDEVGGEALG",
+      "cagRepeatCount": null
+    },
+    "alignment": {
+      "geneSymbol": "HBB",
+      "refSeqId": "NM_000518.5",
+      "identityPercent": 98.91,
+      "coveragePercent": 100,
+      "score": 180,
+      "matches": 91,
+      "mismatches": 1,
+      "gaps": 0,
+      "queryAligned": "ATGGTGCATCTGACTCCTGTGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+      "matchLine": "|||||||||||||||||||×||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||",
+      "refAligned": "ATGGTGCATCTGACTCCTGAGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+      "refStartPos": 1,
+      "refEndPos": 92,
+      "detectedMismatches": [
+        {
+          "position": 20,
+          "refBase": "A",
+          "queryBase": "T",
+          "type": "substitution",
+          "knownVariant": {
+            "id": "hbb-rs334",
+            "hgvsC": "c.20A>T",
+            "hgvsP": "p.Glu7Val (Glu6Val)",
+            "rsId": "rs334",
+            "position": 20,
+            "ref": "A",
+            "alt": "T",
+            "consequence": "Missense variant",
+            "clinicalSignificance": "Pathogenic",
+            "disease": "Sickle Cell Disease",
+            "omimId": "603903",
+            "inheritance": "Autosomal recessive",
+            "alleleFrequency": "0.0087 (gnomAD global)"
+          }
+        }
+      ],
+      "matchedKnownVariants": [
+        {
+          "id": "hbb-rs334",
+          "hgvsC": "c.20A>T",
+          "hgvsP": "p.Glu7Val (Glu6Val)",
+          "rsId": "rs334",
+          "position": 20,
+          "ref": "A",
+          "alt": "T",
+          "consequence": "Missense variant",
+          "clinicalSignificance": "Pathogenic",
+          "disease": "Sickle Cell Disease",
+          "omimId": "603903",
+          "inheritance": "Autosomal recessive",
+          "alleleFrequency": "0.0087 (gnomAD global)"
+        }
+      ],
+      "isRepeatExpansion": false
+    },
+    "topMatches": [
+      {
+        "geneSymbol": "HBB",
+        "refSeqId": "NM_000518.5",
+        "identityPercent": 98.91,
+        "coveragePercent": 100,
+        "score": 180,
+        "matches": 91,
+        "mismatches": 1,
+        "gaps": 0,
+        "queryAligned": "ATGGTGCATCTGACTCCTGTGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+        "matchLine": "|||||||||||||||||||×||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||",
+        "refAligned": "ATGGTGCATCTGACTCCTGAGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+        "refStartPos": 1,
+        "refEndPos": 92,
+        "detectedMismatches": [
+          {
+            "position": 20,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution",
+            "knownVariant": {
+              "id": "hbb-rs334",
+              "hgvsC": "c.20A>T",
+              "hgvsP": "p.Glu7Val (Glu6Val)",
+              "rsId": "rs334",
+              "position": 20,
+              "ref": "A",
+              "alt": "T",
+              "consequence": "Missense variant",
+              "clinicalSignificance": "Pathogenic",
+              "disease": "Sickle Cell Disease",
+              "omimId": "603903",
+              "inheritance": "Autosomal recessive",
+              "alleleFrequency": "0.0087 (gnomAD global)"
+            }
+          }
+        ],
+        "matchedKnownVariants": [
+          {
+            "id": "hbb-rs334",
+            "hgvsC": "c.20A>T",
+            "hgvsP": "p.Glu7Val (Glu6Val)",
+            "rsId": "rs334",
+            "position": 20,
+            "ref": "A",
+            "alt": "T",
+            "consequence": "Missense variant",
+            "clinicalSignificance": "Pathogenic",
+            "disease": "Sickle Cell Disease",
+            "omimId": "603903",
+            "inheritance": "Autosomal recessive",
+            "alleleFrequency": "0.0087 (gnomAD global)"
+          }
+        ],
+        "isRepeatExpansion": false
+      },
+      {
+        "geneSymbol": "APOE",
+        "refSeqId": "NM_000041.4",
+        "identityPercent": 57.61,
+        "coveragePercent": 49,
+        "score": 11,
+        "matches": 53,
+        "mismatches": 22,
+        "gaps": 17,
+        "queryAligned": "ATGGTGCATCTGACTCCTGTGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+        "matchLine": "×||| || ×|×||  |×|| |××||×||×|| ||  ×|×| ||  |||×|| | || |×||×|| ×| ||×||××||××|×||×| ||×|||",
+        "refAligned": "CTGG-GC-GCGGA--CATG-GAGGACGTGTG-CG--GCCG-CC--TGGTGC-A-GT-ACCGCGG-CG-AGGTGCAGGCCATGCTC-GGCCAG",
+        "refStartPos": 1,
+        "refEndPos": 75,
+        "detectedMismatches": [
+          {
+            "position": 1,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 5,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 7,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 7,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 9,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 12,
+            "refBase": "-",
+            "queryBase": "CT",
+            "type": "insertion"
+          },
+          {
+            "position": 13,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 16,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 17,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 18,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 21,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 24,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution",
+            "knownVariant": {
+              "id": "apoe-rs429358",
+              "hgvsC": "c.388T>C",
+              "hgvsP": "p.Cys130Arg (Cys112Arg · ε4)",
+              "rsId": "rs429358",
+              "position": 23,
+              "ref": "T",
+              "alt": "C",
+              "consequence": "Missense risk allele",
+              "clinicalSignificance": "Risk Factor",
+              "disease": "Late-Onset Alzheimer Disease (APOE ε4)",
+              "omimId": "104310",
+              "inheritance": "Complex / Semi-dominant risk",
+              "alleleFrequency": "0.14 (gnomAD global)"
+            }
+          },
+          {
+            "position": 27,
+            "refBase": "-",
+            "queryBase": "C",
+            "type": "insertion"
+          },
+          {
+            "position": 29,
+            "refBase": "-",
+            "queryBase": "TT",
+            "type": "insertion"
+          },
+          {
+            "position": 29,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 31,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 33,
+            "refBase": "-",
+            "queryBase": "C",
+            "type": "insertion"
+          },
+          {
+            "position": 35,
+            "refBase": "-",
+            "queryBase": "TG",
+            "type": "insertion"
+          },
+          {
+            "position": 38,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 41,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 42,
+            "refBase": "-",
+            "queryBase": "G",
+            "type": "insertion"
+          },
+          {
+            "position": 44,
+            "refBase": "-",
+            "queryBase": "G",
+            "type": "insertion"
+          },
+          {
+            "position": 45,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 48,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 51,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 51,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 53,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 55,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 58,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 59,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 62,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 63,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 65,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 68,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 70,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 72,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          }
+        ],
+        "matchedKnownVariants": [
+          {
+            "id": "apoe-rs429358",
+            "hgvsC": "c.388T>C",
+            "hgvsP": "p.Cys130Arg (Cys112Arg · ε4)",
+            "rsId": "rs429358",
+            "position": 23,
+            "ref": "T",
+            "alt": "C",
+            "consequence": "Missense risk allele",
+            "clinicalSignificance": "Risk Factor",
+            "disease": "Late-Onset Alzheimer Disease (APOE ε4)",
+            "omimId": "104310",
+            "inheritance": "Complex / Semi-dominant risk",
+            "alleleFrequency": "0.14 (gnomAD global)"
+          }
+        ],
+        "isRepeatExpansion": false
+      },
+      {
+        "geneSymbol": "TP53",
+        "refSeqId": "NM_000546.6",
+        "identityPercent": 55.79,
+        "coveragePercent": 61,
+        "score": 10,
+        "matches": 53,
+        "mismatches": 30,
+        "gaps": 12,
+        "queryAligned": "ATGGTGCATCTGACTCCTGTGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATG-AAGT-TGGTGGTGAG-GCCCTGGGCAG",
+        "matchLine": "|×××||×|  ×||||||×|||| ×|| |||×|×|××||×|××|×|××××|  |||||  ||||××|| ×××| |××||| ||| |×||×|×|||×",
+        "refAligned": "ACACTGGA--AGACTCCAGTGG-TAA-TCTACTGGGACGGAACAGCTTTG--AGGTG--CGTGTTTGTGCCTGTCCTGG-GAGAGACCGGCGCAC",
+        "refStartPos": 37,
+        "refEndPos": 122,
+        "detectedMismatches": [
+          {
+            "position": 38,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 39,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 40,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 43,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 45,
+            "refBase": "-",
+            "queryBase": "TC",
+            "type": "insertion"
+          },
+          {
+            "position": 45,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 52,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 57,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 57,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 60,
+            "refBase": "-",
+            "queryBase": "G",
+            "type": "insertion"
+          },
+          {
+            "position": 63,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 65,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 67,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 68,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 71,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 73,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 74,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 76,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 78,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 79,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 80,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 81,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 83,
+            "refBase": "-",
+            "queryBase": "CA",
+            "type": "insertion"
+          },
+          {
+            "position": 88,
+            "refBase": "-",
+            "queryBase": "AA",
+            "type": "insertion"
+          },
+          {
+            "position": 92,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 93,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 96,
+            "refBase": "T",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 97,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 98,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 99,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 101,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 103,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 104,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 108,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 111,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 113,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 116,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 118,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 122,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          }
+        ],
+        "matchedKnownVariants": [],
+        "isRepeatExpansion": false
+      },
+      {
+        "geneSymbol": "LDLR",
+        "refSeqId": "NM_000527.5",
+        "identityPercent": 55.56,
+        "coveragePercent": 61.3,
+        "score": 8,
+        "matches": 55,
+        "mismatches": 30,
+        "gaps": 14,
+        "queryAligned": "ATGG-TGCATCTGACTCCTGTGGAGAAGT-C-TGCC-GTTA-CTGCCCTGTGGGGCAAGGTGAACGT-GGATGAAGTTGGTGGTGAGGCCCTGGGCA-G",
+        "matchLine": "|×|| ×××||||||   | |×|||×||×| | ××|| ||×| |||||| |××××||×||×××|×|×| ××|||×|| ||××||||||××|×| ××|| |",
+        "refAligned": "AAGGACAAATCTGA---C-GAGGAAAACTGCGCCCCAGTCACCTGCCC-GGCCAGCGAGTCCACCTTCCAATGCAG-TGACGGTGAGTGCAT-CCCACG",
+        "refStartPos": 4,
+        "refEndPos": 95,
+        "detectedMismatches": [
+          {
+            "position": 5,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 8,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 9,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 10,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 11,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 18,
+            "refBase": "-",
+            "queryBase": "CTC",
+            "type": "insertion"
+          },
+          {
+            "position": 19,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 20,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 24,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 27,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 29,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 31,
+            "refBase": "G",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 32,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 33,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 36,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 39,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 41,
+            "refBase": "C",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 48,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 49,
+            "refBase": "G",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 50,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 51,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 52,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 55,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 58,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 59,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 60,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 62,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 64,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 66,
+            "refBase": "C",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 67,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 68,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 72,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 75,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 77,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 78,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 85,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 86,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 88,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 90,
+            "refBase": "-",
+            "queryBase": "G",
+            "type": "insertion"
+          },
+          {
+            "position": 90,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 91,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 94,
+            "refBase": "C",
+            "queryBase": "-",
+            "type": "deletion"
+          }
+        ],
+        "matchedKnownVariants": [],
+        "isRepeatExpansion": false
+      },
+      {
+        "geneSymbol": "KRAS",
+        "refSeqId": "NM_004985.5",
+        "identityPercent": 54.17,
+        "coveragePercent": 79.3,
+        "score": 4,
+        "matches": 52,
+        "mismatches": 32,
+        "gaps": 12,
+        "queryAligned": "ATG-GTGCATCTGACTCCTGTGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAG-GTGAACGTG--GATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+        "matchLine": "||| ×||×||×| |××|×||| | |×||| ||××|×|××|| ×| || ×|||||| ||| ×|×||  |||××||×|××|×××||××|××|××|××|",
+        "refAligned": "ATGACTGAATAT-AAACTTGT-G-GTAGT-TGGAGCTGGTG-GC-GT-AGGCAAGAGTG-CCTTGACGATACAGCTAATTCAGAATCATTTTGTGG",
+        "refStartPos": 1,
+        "refEndPos": 88,
+        "detectedMismatches": [
+          {
+            "position": 4,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 5,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 8,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 11,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 13,
+            "refBase": "-",
+            "queryBase": "G",
+            "type": "insertion"
+          },
+          {
+            "position": 14,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 15,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 17,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 21,
+            "refBase": "-",
+            "queryBase": "G",
+            "type": "insertion"
+          },
+          {
+            "position": 22,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 23,
+            "refBase": "T",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 27,
+            "refBase": "-",
+            "queryBase": "C",
+            "type": "insertion"
+          },
+          {
+            "position": 29,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 30,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 32,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 34,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution",
+            "knownVariant": {
+              "id": "kras-g12c",
+              "hgvsC": "c.34G>T",
+              "hgvsP": "p.Gly12Cys",
+              "rsId": "rs121913529",
+              "position": 34,
+              "ref": "G",
+              "alt": "T",
+              "consequence": "Missense activating variant",
+              "clinicalSignificance": "Drug Response",
+              "disease": "KRAS G12C-Mutant NSCLC & Solid Tumors",
+              "omimId": "211980",
+              "inheritance": "Somatic",
+              "alleleFrequency": "Somatic driver (~13% lung adenocarcinomas)"
+            }
+          },
+          {
+            "position": 35,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution",
+            "knownVariant": {
+              "id": "kras-g12c",
+              "hgvsC": "c.34G>T",
+              "hgvsP": "p.Gly12Cys",
+              "rsId": "rs121913529",
+              "position": 34,
+              "ref": "G",
+              "alt": "T",
+              "consequence": "Missense activating variant",
+              "clinicalSignificance": "Drug Response",
+              "disease": "KRAS G12C-Mutant NSCLC & Solid Tumors",
+              "omimId": "211980",
+              "inheritance": "Somatic",
+              "alleleFrequency": "Somatic driver (~13% lung adenocarcinomas)"
+            }
+          },
+          {
+            "position": 38,
+            "refBase": "-",
+            "queryBase": "C",
+            "type": "insertion"
+          },
+          {
+            "position": 38,
+            "refBase": "G",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 40,
+            "refBase": "-",
+            "queryBase": "T",
+            "type": "insertion"
+          },
+          {
+            "position": 42,
+            "refBase": "-",
+            "queryBase": "G",
+            "type": "insertion"
+          },
+          {
+            "position": 42,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 49,
+            "refBase": "A",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 53,
+            "refBase": "-",
+            "queryBase": "A",
+            "type": "insertion"
+          },
+          {
+            "position": 53,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 55,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 58,
+            "refBase": "AC",
+            "queryBase": "-",
+            "type": "deletion"
+          },
+          {
+            "position": 63,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 64,
+            "refBase": "C",
+            "queryBase": "A",
+            "type": "substitution"
+          },
+          {
+            "position": 67,
+            "refBase": "C",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 69,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 70,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 72,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 73,
+            "refBase": "C",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 74,
+            "refBase": "A",
+            "queryBase": "T",
+            "type": "substitution"
+          },
+          {
+            "position": 77,
+            "refBase": "A",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 78,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 80,
+            "refBase": "A",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 81,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 83,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 84,
+            "refBase": "T",
+            "queryBase": "G",
+            "type": "substitution"
+          },
+          {
+            "position": 86,
+            "refBase": "T",
+            "queryBase": "C",
+            "type": "substitution"
+          },
+          {
+            "position": 87,
+            "refBase": "G",
+            "queryBase": "A",
+            "type": "substitution"
+          }
+        ],
+        "matchedKnownVariants": [
+          {
+            "id": "kras-g12c",
+            "hgvsC": "c.34G>T",
+            "hgvsP": "p.Gly12Cys",
+            "rsId": "rs121913529",
+            "position": 34,
+            "ref": "G",
+            "alt": "T",
+            "consequence": "Missense activating variant",
+            "clinicalSignificance": "Drug Response",
+            "disease": "KRAS G12C-Mutant NSCLC & Solid Tumors",
+            "omimId": "211980",
+            "inheritance": "Somatic",
+            "alleleFrequency": "Somatic driver (~13% lung adenocarcinomas)"
+          }
+        ],
+        "isRepeatExpansion": false
+      }
+    ],
+    "matchedReference": {
+      "symbol": "HBB",
+      "name": "Hemoglobin Subunit Beta",
+      "chromosome": "11p15.4",
+      "refSeqId": "NM_000518.5",
+      "ensemblId": "ENSG00000244734",
+      "uniprotId": "P68871",
+      "omimId": "141900",
+      "category": "Hematology",
+      "summary": "Encodes the beta-globin polypeptide chain of adult hemoglobin (HbA). Point mutations destabilize hemoglobin tetramer solubility and cause sickling or beta-thalassemia.",
+      "referenceSequence": "ATGGTGCATCTGACTCCTGAGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG",
+      "proteinDomain": "Exon 1 · N-terminal beta-globin helix A (codons 1–30)",
+      "sequenceType": "dna",
+      "variants": [
+        {
+          "id": "hbb-rs334",
+          "hgvsC": "c.20A>T",
+          "hgvsP": "p.Glu7Val (Glu6Val)",
+          "rsId": "rs334",
+          "position": 20,
+          "ref": "A",
+          "alt": "T",
+          "consequence": "Missense variant",
+          "clinicalSignificance": "Pathogenic",
+          "disease": "Sickle Cell Disease",
+          "omimId": "603903",
+          "inheritance": "Autosomal recessive",
+          "alleleFrequency": "0.0087 (gnomAD global)"
+        },
+        {
+          "id": "hbb-rs33950507",
+          "hgvsC": "c.79G>A",
+          "hgvsP": "p.Glu27Lys (HbE)",
+          "rsId": "rs33950507",
+          "position": 79,
+          "ref": "G",
+          "alt": "A",
+          "consequence": "Missense / splice enhancer",
+          "clinicalSignificance": "Pathogenic",
+          "disease": "Hemoglobin E / Beta-Thalassemia",
+          "omimId": "613985",
+          "inheritance": "Autosomal recessive",
+          "alleleFrequency": "0.0021 (gnomAD global)"
+        }
+      ],
+      "associatedDiseases": [
+        {
+          "name": "Sickle Cell Disease",
+          "omimId": "603903",
+          "inheritance": "Autosomal recessive",
+          "description": "Hydrophobic valine substitution induces deoxy-HbS polymerization, red cell sickling, vaso-occlusive crises, and chronic hemolytic anemia."
+        },
+        {
+          "name": "Beta-Thalassemia",
+          "omimId": "613985",
+          "inheritance": "Autosomal recessive",
+          "description": "Reduced or absent beta-globin synthesis leading to ineffective erythropoiesis and microcytic anemia."
+        }
+      ],
+      "drugs": [
+        {
+          "name": "Hydroxyurea",
+          "role": "First-line disease modifier",
+          "mechanism": "Ribonucleotide reductase inhibitor; elevates fetal hemoglobin (HbF) to inhibit HbS polymerization.",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "RRM2 / HbF induction",
+          "fallbackCid": 3657
+        },
+        {
+          "name": "L-Glutamine",
+          "role": "Antioxidant supportive therapy",
+          "mechanism": "Increases NAD+ redox potential inside sickle erythrocytes to reduce oxidative membrane damage.",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "Erythrocyte redox balance",
+          "fallbackCid": 5961
+        },
+        {
+          "name": "Voxelotor",
+          "role": "Hemoglobin S polymerization inhibitor",
+          "mechanism": "Covalent reversible binder stabilizing the oxygenated R-state conformation of HbS (note: verify current regulatory status).",
+          "status": "Clinical Trial",
+          "phase": "Phase 3 / Post-market review",
+          "target": "Hemoglobin subunit alpha/beta",
+          "fallbackCid": 71602803
+        },
+        {
+          "name": "Mitapivat",
+          "role": "Pyruvate kinase activator",
+          "mechanism": "Activates erythrocyte PKR to increase ATP levels and reduce 2,3-BPG, decreasing HbS sickling.",
+          "status": "Clinical Trial",
+          "phase": "Phase 2/3",
+          "target": "PKLR",
+          "fallbackCid": 118571288
+        }
+      ]
+    },
+    "liveData": {
+      "ncbiGenes": [
+        {
+          "uid": "3043",
+          "name": "HBB",
+          "description": "hemoglobin subunit beta",
+          "chromosome": "11",
+          "summary": "The alpha (HBA) and beta (HBB) loci determine the structure of the 2 types of polypeptide chains in adult hemoglobin, Hb A. The normal adult hemoglobin tetramer consists of two alpha chains and two beta chains. Mutant beta globin causes sickle cell anemia. Absence of beta chain causes beta-zero-thalassemia. Reduced amounts of detectable beta globin causes beta-plus-thalassemia. The order of the genes in the beta-glob",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/3043"
+        },
+        {
+          "uid": "85344",
+          "name": "KRT89P",
+          "description": "keratin 89, pseudogene",
+          "chromosome": "12",
+          "summary": "",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/85344"
+        }
+      ],
+      "clinvarVariants": [
+        {
+          "uid": "446748",
+          "title": "NM_000518.4(HBB):c.[205C>T;20A>T]",
+          "clinicalSignificance": "other",
+          "traits": [
+            "HEMOGLOBIN JAMAICA PLAIN"
+          ],
+          "gene": "HBB",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/446748/"
+        },
+        {
+          "uid": "446747",
+          "title": "NM_000518.4(HBB):c.[20A>T;271G>A]",
+          "clinicalSignificance": "Pathogenic",
+          "traits": [
+            "HEMOGLOBIN S (CAMEROON)"
+          ],
+          "gene": "HBB",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/446747/"
+        },
+        {
+          "uid": "446738",
+          "title": "NM_000518.4(HBB):c.[20A>T;428C>T]",
+          "clinicalSignificance": "Pathogenic",
+          "traits": [
+            "HEMOGLOBIN S (TRAVIS)"
+          ],
+          "gene": "HBB",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/446738/"
+        },
+        {
+          "uid": "446737",
+          "title": "NM_000518.4(HBB):c.[20A>T;249G>Y]",
+          "clinicalSignificance": "Pathogenic",
+          "traits": [
+            "HEMOGLOBIN S (PROVIDENCE)"
+          ],
+          "gene": "HBB",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/446737/"
+        },
+        {
+          "uid": "446736",
+          "title": "NM_000518.4(HBB):c.[20A>T;364G>A]",
+          "clinicalSignificance": "Pathogenic",
+          "traits": [
+            "Sickle cell-Hemoglobin O Arab disease"
+          ],
+          "gene": "HBB",
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/446736/"
+        }
+      ],
+      "ensemblInfo": {
+        "id": "ENSG00000244734",
+        "displayName": "HBB",
+        "description": "hemoglobin subunit beta [Source:HGNC Symbol;Acc:HGNC:4827]",
+        "biotype": "protein_coding",
+        "chromosome": "11",
+        "start": 5225464,
+        "end": 5229395,
+        "strand": -1,
+        "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000244734"
+      },
+      "uniprotInfo": {
+        "accession": "P68871",
+        "proteinName": "Hemoglobin subunit beta",
+        "geneName": "HBB",
+        "functionSummary": "Involved in oxygen transport from the lung to the various peripheral tissues",
+        "length": 147,
+        "url": "https://www.uniprot.org/uniprotkb/P68871/entry"
+      },
+      "openTargetsDiseases": [],
+      "openTargetsDrugs": [],
+      "pubchemCompounds": [
+        {
+          "name": "Hydroxyurea",
+          "cid": 3657,
+          "molecularFormula": "CH4N2O2",
+          "molecularWeight": "76.06 g/mol",
+          "iupacName": "hydroxyurea",
+          "smiles": "C(=O)(N)NO",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3657",
+          "imageUrl": "/api/pubchem/image/3657"
+        },
+        {
+          "name": "L-Glutamine",
+          "cid": 5961,
+          "molecularFormula": "C5H10N2O3",
+          "molecularWeight": "146.14 g/mol",
+          "iupacName": "(2S)-2,5-diamino-5-oxopentanoic acid",
+          "smiles": "C(CC(=O)N)C(C(=O)O)N",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5961",
+          "imageUrl": "/api/pubchem/image/5961"
+        },
+        {
+          "name": "Voxelotor",
+          "cid": 71602803,
+          "molecularFormula": "C19H19N3O3",
+          "molecularWeight": "337.40 g/mol",
+          "iupacName": "2-hydroxy-6-[[2-(2-propan-2-ylpyrazol-3-yl)-3-pyridinyl]methoxy]benzaldehyde",
+          "smiles": "CC(C)N1C(=CC=N1)C2=C(C=CC=N2)COC3=CC=CC(=C3C=O)O",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/71602803",
+          "imageUrl": "/api/pubchem/image/71602803"
+        },
+        {
+          "name": "Mitapivat",
+          "cid": 59634741,
+          "molecularFormula": "C24H26N4O3S",
+          "molecularWeight": "450.60 g/mol",
+          "iupacName": "N-[4-[4-(cyclopropylmethyl)piperazine-1-carbonyl]phenyl]quinoline-8-sulfonamide",
+          "smiles": "C1CC1CN2CCN(CC2)C(=O)C3=CC=C(C=C3)NS(=O)(=O)C4=CC=CC5=C4N=CC=C5",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/compound/59634741",
+          "imageUrl": "/api/pubchem/image/59634741"
+        }
+      ],
+      "sourceStatuses": [
+        {
+          "source": "NCBI",
+          "status": "ok",
+          "recordCount": 2,
+          "query": "HBB",
+          "latencyMs": 1118,
+          "url": "https://www.ncbi.nlm.nih.gov/gene/3043"
+        },
+        {
+          "source": "ClinVar",
+          "status": "ok",
+          "recordCount": 5,
+          "query": "rs334",
+          "latencyMs": 0,
+          "url": "https://www.ncbi.nlm.nih.gov/clinvar/?term=rs334"
+        },
+        {
+          "source": "Ensembl",
+          "status": "ok",
+          "recordCount": 1,
+          "query": "HBB",
+          "latencyMs": 0,
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000244734"
+        },
+        {
+          "source": "UniProt",
+          "status": "ok",
+          "recordCount": 1,
+          "query": "HBB",
+          "latencyMs": 1,
+          "url": "https://www.uniprot.org/uniprotkb/P68871/entry"
+        },
+        {
+          "source": "OpenTargets",
+          "status": "error",
+          "recordCount": 0,
+          "query": "ENSG00000244734",
+          "latencyMs": 299,
+          "url": "https://platform.opentargets.org/target/ENSG00000244734"
+        },
+        {
+          "source": "PubChem",
+          "status": "ok",
+          "recordCount": 4,
+          "query": "Hydroxyurea, L-Glutamine, Voxelotor, Mitapivat",
+          "latencyMs": 0,
+          "url": "https://pubchem.ncbi.nlm.nih.gov/#query=Hydroxyurea"
+        }
+      ]
+    },
+    "aiModelUsed": "gemini-helium",
+    "aiError": null,
+    "stage1": {
+      "matchedGene": "HBB",
+      "matchedRefSeq": "NM_000518.5",
+      "chromosome": "11p15.4",
+      "sequenceQuality": "High-quality 92 bp FASTA sequence (>HBB_mut) with 58.7% GC content, 41.3% AT content, complexity score 1.923, Tm 81.7°C, and 100% coverage against human reference HBB (NM_000518.5) at 98.91% sequence identity.",
+      "structuralFindings": [
+        "No indels, gaps, or repeat expansions detected (0 gaps, CAG repeat count null).",
+        "Single nucleotide substitution detected at c.20 (position 20: A>T) with 91/92 exact base matches.",
+        "Translated protein snippet (MVHLTPVEKSAVTALWGKVNVDEVGGEALG) confirms the Glu-to-Val substitution at position 7 (mature protein position 6: p.Glu6Val / p.Glu7Val)."
+      ],
+      "variantInterpretations": [
+        {
+          "variant": "c.20A>T (p.Glu7Val / Glu6Val)",
+          "hgvs": "NM_000518.5:c.20A>T (p.Glu7Val)",
+          "rsId": "rs334",
+          "effect": "Missense variant replacing hydrophilic glutamic acid (GAG) with hydrophobic valine (GTG) at codon 7 of the beta-globin polypeptide (mature residue 6).",
+          "clinicalSignificance": "Pathogenic",
+          "alleleFrequency": "0.0087 (gnomAD global)",
+          "evidence": "Matched directly to local reference variant hbb-rs334 (Pathogenic for Sickle Cell Disease, OMIM:603903) and corroborated by multiple ClinVar HBB c.20A>T haplotypes (e.g., Hemoglobin S variants)."
+        }
+      ],
+      "analysisSummary": "The 92 bp query sequence aligns with 100% coverage and 98.91% identity to HBB (NM_000518.5, 11p15.4). A single pathogenic missense substitution, c.20A>T (rs334, p.Glu7Val / Glu6Val), was identified, which produces the classic sickle hemoglobin (HbS) beta-globin chain."
+    },
+    "stage2": {
+      "primaryDisease": {
+        "name": "Sickle Cell Disease",
+        "confidencePercent": 98,
+        "omimId": "603903",
+        "inheritance": "Autosomal recessive",
+        "clinicalSignificance": "Pathogenic",
+        "mechanismSummary": "The hydrophobic valine substitution at position 6 of mature beta-globin (p.Glu7Val) creates a sticky patch that induces deoxy-HbS polymerization into rigid fibers, causing erythrocyte sickling, vaso-occlusive crises, and chronic hemolytic anemia.",
+        "keyPhenotypes": [
+          "Chronic hemolytic anemia",
+          "Vaso-occlusive pain crises",
+          "Acute chest syndrome",
+          "Functional asplenia and infection susceptibility",
+          "End-organ ischemic damage"
+        ]
+      },
+      "differentialDiseases": [
+        {
+          "name": "Beta-Thalassemia",
+          "confidencePercent": 45,
+          "omimId": "613985",
+          "rationale": "Also caused by HBB mutations on 11p15.4; compound heterozygosity with HbS (HbS/beta-thalassemia) produces a sickle cell disease phenotype with microcytic anemia and ineffective erythropoiesis.",
+          "associationSource": "Stored Human Reference / NCBI Gene 3043"
+        },
+        {
+          "name": "Hemoglobin S (Cameroon / Travis / Providence) compound haplotypes",
+          "confidencePercent": 40,
+          "omimId": "603903",
+          "rationale": "ClinVar records pathogenic HBB haplotypes combining c.20A>T with secondary cis variants (e.g., c.271G>A, c.428C>T, c.249G>Y) that modulate HbS sickling properties.",
+          "associationSource": "ClinVar (variation IDs 446747, 446738, 446737)"
+        }
+      ],
+      "biomarkerPathways": [
+        "Deoxy-HbS polymerization and hemoglobin oxygen affinity pathway",
+        "Fetal hemoglobin (HbF / gamma-globin) induction pathway",
+        "Erythrocyte NAD+/NADH oxidative stress and redox balance",
+        "Pyruvate kinase (PKLR) / ATP and 2,3-BPG glycolytic regulation"
+      ]
+    },
+    "stage3": {
+      "strategySummary": "Therapeutic strategy targets the downstream pathophysiology of the HBB c.20A>T (p.Glu7Val) mutation by (1) inducing fetal hemoglobin (HbF) to sterically inhibit deoxy-HbS polymerization, (2) stabilizing the oxygenated R-state conformation of hemoglobin, (3) reducing erythrocyte oxidative stress, and (4) modulating erythrocyte ATP/2,3-BPG metabolism.",
+      "drugs": [
+        {
+          "name": "Hydroxyurea",
+          "cid": 3657,
+          "molecularFormula": "CH4N2O2",
+          "molecularWeight": "76.06 g/mol",
+          "iupacName": "hydroxyurea",
+          "smiles": "C(=O)(N)NO",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "RRM2 / HbF induction",
+          "mechanism": "Ribonucleotide reductase inhibitor that elevates fetal hemoglobin (HbF) levels to inhibit deoxy-HbS polymerization and reduce vaso-occlusive crises.",
+          "efficacyScore": 95,
+          "suitabilityRationale": "First-line, widely established disease-modifying therapy directly counteracting HbS polymerization caused by HBB c.20A>T. Confirmed in PubChem (CID 3657).",
+          "pharmacogenomicNote": "Monitor absolute neutrophil count and reticulocytes; baseline HbF levels and BCL11A/HBS1L-MYB loci can influence individual HbF induction response.",
+          "pubchemUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/3657",
+          "imageUrl": "/api/pubchem/image/3657",
+          "source": "PubChem"
+        },
+        {
+          "name": "L-Glutamine",
+          "cid": 5961,
+          "molecularFormula": "C5H10N2O3",
+          "molecularWeight": "146.14 g/mol",
+          "iupacName": "(2S)-2,5-diamino-5-oxopentanoic acid",
+          "smiles": "C(CC(=O)N)C(C(=O)O)N",
+          "status": "FDA Approved",
+          "phase": "Phase 4 / Approved",
+          "target": "Erythrocyte redox balance",
+          "mechanism": "Increases NAD+ redox potential inside sickle erythrocytes to mitigate oxidative membrane damage and hemolysis.",
+          "efficacyScore": 82,
+          "suitabilityRationale": "FDA-approved adjunctive therapy for reducing acute complications of Sickle Cell Disease. Confirmed in PubChem (CID 5961).",
+          "pharmacogenomicNote": "No major CYP-mediated pharmacogenomic contraindications; monitor renal and hepatic function during long-term supplementation.",
+          "pubchemUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5961",
+          "imageUrl": "/api/pubchem/image/5961",
+          "source": "PubChem"
+        },
+        {
+          "name": "Voxelotor",
+          "cid": 71602803,
+          "molecularFormula": "C19H19N3O3",
+          "molecularWeight": "337.40 g/mol",
+          "iupacName": "2-hydroxy-6-[[2-(2-propan-2-ylpyrazol-3-yl)-3-pyridinyl]methoxy]benzaldehyde",
+          "smiles": "CC(C)N1C(=CC=N1)C2=C(C=CC=N2)COC3=CC=CC(=C3C=O)O",
+          "status": "Clinical Trial",
+          "phase": "Phase 3 / Post-market review",
+          "target": "Hemoglobin subunit alpha/beta",
+          "mechanism": "Covalent reversible binder stabilizing the oxygenated R-state conformation of HbS to prevent polymerization.",
+          "efficacyScore": 74,
+          "suitabilityRationale": "Directly targets the mutant HbS tetramer to reduce sickling and improve hemoglobin levels; verify current regulatory status before clinical use. Confirmed in PubChem (CID 71602803).",
+          "pharmacogenomicNote": "Primarily metabolized by CYP3A4; avoid strong CYP3A4 inducers or inhibitors that may alter plasma exposure.",
+          "pubchemUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/71602803",
+          "imageUrl": "/api/pubchem/image/71602803",
+          "source": "PubChem"
+        },
+        {
+          "name": "Mitapivat",
+          "cid": 59634741,
+          "molecularFormula": "C24H26N4O3S",
+          "molecularWeight": "450.60 g/mol",
+          "iupacName": "N-[4-[4-(cyclopropylmethyl)piperazine-1-carbonyl]phenyl]quinoline-8-sulfonamide",
+          "smiles": "C1CC1CN2CCN(CC2)C(=O)C3=CC=C(C=C3)NS(=O)(=O)C4=CC=CC5=C4N=CC=C5",
+          "status": "Clinical Trial",
+          "phase": "Phase 2/3",
+          "target": "PKLR",
+          "mechanism": "Allosteric activator of erythrocyte pyruvate kinase (PKR), increasing ATP levels and decreasing 2,3-BPG to reduce HbS polymerization and sickling.",
+          "efficacyScore": 70,
+          "suitabilityRationale": "Promising investigational small molecule addressing erythrocyte energetics and deoxy-HbS stability. Confirmed in PubChem (CID 59634741).",
+          "pharmacogenomicNote": "Evaluated in SCD independent of PKLR deficiency; monitor for liver enzyme elevations and CYP3A4 drug-drug interactions.",
+          "pubchemUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/59634741",
+          "imageUrl": "/api/pubchem/image/59634741",
+          "source": "PubChem"
+        }
+      ],
+      "precisionMedicineNotes": [
+        "Confirm zygosity (homozygous HbSS vs. heterozygous HbAS sickle cell trait vs. compound heterozygous HbSC or HbS/beta-thalassemia) before initiating systemic disease-modifying therapy.",
+        "Assess baseline fetal hemoglobin (HbF) and screen for co-inherited alpha-thalassemia deletions, which significantly modify clinical severity.",
+        "Consider curative allogeneic hematopoietic stem cell transplantation or autologous gene therapy/editing (targeting BCL11A or HBB) for eligible patients with severe phenotypes."
+      ]
+    }
+  }
+]
